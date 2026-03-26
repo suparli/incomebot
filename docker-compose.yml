@@ -1,0 +1,13 @@
+version: '3.8'
+
+services:
+  bot-keuangan:
+    build: .
+    container_name: incomebottelegram
+    restart: unless-stopped
+    # Mengikat timezone agar log console sesuai dengan waktu di laptop
+    environment:
+      - TZ=Asia/Jakarta
+    volumes:
+      - ./.env:/app/.env
+      - ./credentials.json:/app/credentials.json

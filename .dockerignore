@@ -1,0 +1,10 @@
+# Jangan masukkan folder ini ke dalam Docker agar proses build cepat
+node_modules
+npm-debug.log
+
+# Jangan masukkan folder git
+.git
+.gitignore
+
+# Jangan masukkan log TS jika ada
+*.tsbuildinfo
